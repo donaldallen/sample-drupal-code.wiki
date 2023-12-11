@@ -299,4 +299,4 @@ Save the following in a .json file on your local and import it into [Postman](ht
 
 After importing you should see the following in Postman:
 
-![CleanShot 2023-07-21 at 11 01 53](https://github.com/donaldallen/sample-drupal-code/assets/453784/9a43eb38-faf8-41ff-9482-8da84347cb47)
+![9a43eb38-faf8-41ff-9482-8da84347cb47](https://github.com/donaldallen/sample-drupal-code/assets/453784/0dfbb5c5-21b2-4b37-8a08-8460decc6bf4)
