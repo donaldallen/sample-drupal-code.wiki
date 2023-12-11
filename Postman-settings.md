@@ -6,7 +6,7 @@ Below is the export of the testing endpoints we use for Third Party Database for
 
 The endpoint in the Postman should only reference the test database, which is `http://blackboard_test.abc_client.org/api/uwapi/`. You can totally make requests to the Production Database, but you should only do that to `GET` data, never to `POST`.
 
-**Note**: You must be connected to the Yellow Pencil VPN in order for this to work.
+**Note**: You must be connected to the VPN in order for this to work.
 
 Save the following in a .json file on your local and import it into [Postman](https://www.postman.com/).
 
