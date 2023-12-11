@@ -6,6 +6,6 @@
   * [Updating member dues status for working with Grey Cards][member_dues_status]
 
 [home]: https://github.com/donaldallen/sample-drupal-code/wiki
-[techdocs]: https://github.com/donaldallen/sample-drupal-code/wiki/Third Party Database
+[techdocs]: https://github.com/donaldallen/sample-drupal-code/wiki/UnionWare
 [postman]: https://github.com/donaldallen/sample-drupal-code/wiki/Postman-settings
-[member_dues_status]: https://github.com/donaldallen/sample-drupal-code/wiki/Updating-member-dues-status-in-Third Party Database
+[member_dues_status]: https://github.com/donaldallen/sample-drupal-code/wiki/Updating-member-dues-status-in-Unionware
