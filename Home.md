@@ -1,1 +1,1 @@
-Welcome to the sample-drupal-code wiki!
+Welcome to the demo wiki!
