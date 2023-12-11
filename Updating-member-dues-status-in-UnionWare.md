@@ -9,11 +9,11 @@ To do so, make sure you are only referencing [Third Party Database's test databa
 
 Now, when you login to your local ABC CLIENT instance (or ABC CLIENT UAT) with `409945` (you can update the password any way you like, or you can masquerade):
 
-![CleanShot 2023-07-21 at 11 11 26](https://github.com/donaldallen/sample-drupal-code/assets/453784/bdfb05a6-fb25-4699-9031-d1b898885582)
+![bdfb05a6-fb25-4699-9031-d1b898885582](https://github.com/donaldallen/sample-drupal-code/assets/453784/b6d186e2-2b0f-4bce-8ec8-7f425ff008e1)
 
 you should be brought to the Grey Card signing page here at `/grey-card`.
 
-![CleanShot 2023-07-21 at 11 15 41](https://github.com/donaldallen/sample-drupal-code/assets/453784/bcfed7c6-fe19-4e19-9e19-537218b89997)
+![bcfed7c6-fe19-4e19-9e19-537218b89997](https://github.com/donaldallen/sample-drupal-code/assets/453784/6fc42661-28b8-4891-aa58-0a1362146dfa)
 
 ## Troubleshooting
 If for whatever reason you signed in and didn't get the Grey Card screen, double check that you did the above steps correctly. It's also possible that Pegasus didn't get the updated user information from Third Party Database for whatever reason. You can force a user sync by going to:
